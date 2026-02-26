@@ -3,7 +3,7 @@
 // Seleciona o banco de dados
 use('BD3-NoSQL-AtlasMongoDB');
 
-// Inserirndo um documento de dados na collection livraria
+// Inserirndo um documento de dados na collection bd3-nosql-atv1
 db['bd3-nosql-atv1'].insertMany(
     [
         {
